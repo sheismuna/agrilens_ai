@@ -100,10 +100,10 @@ export default function HeroSection() {
               className="flex flex-wrap gap-3 mb-10"
             >
               <a
-                href="#pilot"
+                href="https://app.agrilensai.com/"
                 className="inline-flex items-center gap-2 bg-brand-green text-white font-semibold px-7 py-3.5 rounded-xl hover:bg-brand-deep-green transition-all hover:-translate-y-0.5 shadow-sm hover:shadow-lg text-sm"
               >
-                Apply for Pilot Testing
+                Check a maize leaf
                 <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="2">
                   <path d="M3 8h10M9 4l4 4-4 4" />
                 </svg>

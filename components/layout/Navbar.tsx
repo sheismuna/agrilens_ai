@@ -75,10 +75,10 @@ export default function Navbar() {
               See How It Works
             </a>
             <a
-              href="#pilot"
+              href="https://app.agrilensai.com/"
               className="text-sm font-semibold bg-brand-green text-white rounded-lg px-4 py-2 hover:bg-brand-deep-green transition-colors shadow-sm"
             >
-              Apply for Pilot Testing
+              Check a maize leaf
             </a>
           </div>
 
@@ -133,8 +133,8 @@ export default function Navbar() {
                 <a href="#product" onClick={() => setMobileOpen(false)} className="text-center text-sm font-semibold text-brand-green border border-brand-green rounded-lg px-4 py-2.5">
                   See How It Works
                 </a>
-                <a href="#pilot" onClick={() => setMobileOpen(false)} className="text-center text-sm font-semibold bg-brand-green text-white rounded-lg px-4 py-2.5">
-                  Apply for Pilot Testing
+                <a href="https://app.agrilensai.com/" onClick={() => setMobileOpen(false)} className="text-center text-sm font-semibold bg-brand-green text-white rounded-lg px-4 py-2.5">
+                  Check a maize leaf
                 </a>
               </div>
 
